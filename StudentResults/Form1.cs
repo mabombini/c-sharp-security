@@ -219,7 +219,7 @@ namespace StudentResults
 
             // Create database connection string
             // NOTE: reference to MySql.Data must be added (download via TOOLS > NUGET PACKAGE MANAGER)
-            //string connStr = "server=lamp2.tafe.mst;user=elan;database=classlist;port=3306;password=Elan759GC";
+
             string connStr = "server=localhost;user=root;database=classlist;port=3306";
             // set up connection
             MySqlConnection conn = new MySqlConnection(connStr);
